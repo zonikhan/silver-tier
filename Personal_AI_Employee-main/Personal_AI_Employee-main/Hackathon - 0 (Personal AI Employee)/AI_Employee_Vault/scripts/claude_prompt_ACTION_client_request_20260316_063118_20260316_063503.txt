@@ -1,0 +1,16 @@
+
+You are processing an item from the AI Employee Needs_Action folder.
+
+Vault Path: D:\Personal_AI_Employee\Hackathon - 0 (Personal AI Employee)\AI_Employee_Vault
+Item File: D:\Personal_AI_Employee\Hackathon - 0 (Personal AI Employee)\AI_Employee_Vault\Needs_Action\ACTION_client_request_20260316_063118_20260316_063503.md
+Plan File: D:\Personal_AI_Employee\Hackathon - 0 (Personal AI Employee)\AI_Employee_Vault\Plans\PLAN_ACTION_client_request_20260316_063118_20260316_063503.md
+
+Instructions:
+1. Read the item file at: D:\Personal_AI_Employee\Hackathon - 0 (Personal AI Employee)\AI_Employee_Vault\Needs_Action\ACTION_client_request_20260316_063118_20260316_063503.md
+2. Read the Company Handbook at: AI_Employee_Vault\Company_Handbook.md
+3. Create/update the plan file at: D:\Personal_AI_Employee\Hackathon - 0 (Personal AI Employee)\AI_Employee_Vault\Plans\PLAN_ACTION_client_request_20260316_063118_20260316_063503.md
+4. Take appropriate actions based on the item type
+5. For any sensitive actions (payments, new contacts), create an approval file
+6. When complete, move the item to /Done and update the plan
+
+Use the Ralph Wiggum pattern - keep working until the task is fully complete.

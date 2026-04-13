@@ -1,0 +1,5 @@
+# AI Employee - Bronze Tier
+# Python dependencies for watchers
+
+# File system monitoring
+watchdog>=4.0.0

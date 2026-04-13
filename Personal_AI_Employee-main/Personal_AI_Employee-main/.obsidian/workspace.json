@@ -1,0 +1,190 @@
+{
+  "main": {
+    "id": "cdb92c39fb53e29a",
+    "type": "split",
+    "children": [
+      {
+        "id": "6a4cd6a5323c8a3c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b7bd05edfe808764",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Hackathon - 0 (Personal AI Employee)/SILVER_TIER_COMPLETION_REPORT.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "SILVER_TIER_COMPLETION_REPORT"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5a8353d18c5ecbab",
+    "type": "split",
+    "children": [
+      {
+        "id": "d88e03507511b641",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fa73275b706ab07f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "d231407245522b30",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "c9e024f11b5f71d3",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2dc50b4745c111c9",
+    "type": "split",
+    "children": [
+      {
+        "id": "5771212f611f63e7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bbbc3eae5ded7802",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Hackathon - 0 (Personal AI Employee)/SILVER_TIER_COMPLETION_REPORT.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for SILVER_TIER_COMPLETION_REPORT"
+            }
+          },
+          {
+            "id": "47fd724a6134dc19",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Hackathon - 0 (Personal AI Employee)/SILVER_TIER_COMPLETION_REPORT.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from SILVER_TIER_COMPLETION_REPORT"
+            }
+          },
+          {
+            "id": "21182158914ec07a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "ceeff39d106f449b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "154ae3616b7355c7",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Hackathon - 0 (Personal AI Employee)/SILVER_TIER_COMPLETION_REPORT.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of SILVER_TIER_COMPLETION_REPORT"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "b7bd05edfe808764",
+  "lastOpenFiles": [
+    "Hackathon - 0 (Personal AI Employee)/SILVER_TIER_DEMO_PROOF.md"
+  ]
+}

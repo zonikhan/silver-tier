@@ -1,0 +1,12 @@
+
+Client Request - Website Update
+
+From: client@example.com
+Date: March 16, 2026
+
+Hi,
+
+Please update the homepage with the new product launch banner.
+The banner assets are attached.
+
+Thanks!

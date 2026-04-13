@@ -1,0 +1,12 @@
+INVOICE #12345
+
+Date: March 16, 2026
+To: John Doe
+From: ABC Company
+
+Amount Due: $500.00
+Payment Terms: Net 30
+
+Please process payment at your earliest convenience.
+
+Thank you for your business!
